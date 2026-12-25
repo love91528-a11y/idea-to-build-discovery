@@ -1,0 +1,859 @@
+[
+  {
+    "id": "CH-01",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "大象",
+    "emoji": "🐘",
+    "category": "動物",
+    "prompt": "用長鼻子甩一甩的動作表演，不能出聲喔！",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-02",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "青蛙",
+    "emoji": "🐸",
+    "category": "動物",
+    "prompt": "蹲下來青蛙跳，模仿看看吧！",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-03",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "刷牙",
+    "emoji": "🪥",
+    "category": "日常生活",
+    "prompt": "拿著牙刷刷刷刷，讓大家猜猜看！",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-04",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "開飛機",
+    "emoji": "✈️",
+    "category": "交通工具",
+    "prompt": "張開雙手左右傾斜，演出起飛的感覺！",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-05",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "消防員滅火",
+    "emoji": "🚒",
+    "category": "職業",
+    "prompt": "拉水管、瞄準火苗噴水！",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-06",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "打雷下雨",
+    "emoji": "⛈️",
+    "category": "自然現象",
+    "prompt": "先遮頭躲雨，再演出轟隆打雷！",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-07",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "假裝迷路的人",
+    "emoji": "🧭",
+    "category": "人物情境",
+    "prompt": "東張西望、看地圖又搔頭，不能說出關鍵字！",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-08",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "端很燙的湯走路",
+    "emoji": "🍲",
+    "category": "人物情境",
+    "prompt": "小心翼翼吹氣、墊腳尖慢慢走！",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-09",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "魔術師變出兔子",
+    "emoji": "🎩",
+    "category": "職業",
+    "prompt": "揮魔術棒、掀帽子、驚喜抱出兔子！",
+    "timerSec": 45
+  },
+  {
+    "id": "BD-01",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "原地跳 5 下",
+    "emoji": "🦘",
+    "prompt": "雙腳併攏，在安全空間輕輕跳 5 下。",
+    "timerSec": 15
+  },
+  {
+    "id": "BD-02",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "單腳站立 5 秒",
+    "emoji": "🦩",
+    "prompt": "扶著椅背或張開手穩穩站好 5 秒。",
+    "timerSec": 10
+  },
+  {
+    "id": "BD-03",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "舉高雙手伸懶腰",
+    "emoji": "🙆",
+    "prompt": "像大樹一樣往上伸展 5 秒。",
+    "timerSec": 10
+  },
+  {
+    "id": "BD-04",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "左手摸右腳",
+    "emoji": "🦵",
+    "prompt": "彎腰用左手輕觸右腳尖，再換邊一次。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-05",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "蹲下後雙手舉高",
+    "emoji": "🏋️",
+    "prompt": "慢慢半蹲再站起來把雙手舉高，做 3 次。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-06",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "螃蟹橫著走 3 步",
+    "emoji": "🦀",
+    "prompt": "往左走 3 步、再往右走 3 步。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-07",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "單腳站立＋交替拍肩",
+    "emoji": "🕺",
+    "prompt": "單腳站穩的同時，雙手輪流拍左右肩膀 3 次。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-08",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "原地踏步＋拍手",
+    "emoji": "👏",
+    "prompt": "抬膝踏步，每踏兩步拍手一次，持續 15 秒。",
+    "timerSec": 15
+  },
+  {
+    "id": "BD-09",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "單腳站立比出數字 5",
+    "emoji": "✋",
+    "prompt": "單腳站立 5 秒，同時用另一隻手比出 5。",
+    "timerSec": 15
+  },
+  {
+    "id": "LS-01",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "拍手兩下",
+    "emoji": "👏",
+    "prompt": "聽到「拍手」就拍兩下，聽到「摸頭」就摸頭。",
+    "timerSec": 15
+  },
+  {
+    "id": "LS-02",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說出紅色物品",
+    "emoji": "🍎",
+    "prompt": "聽完題目，立刻說出一樣紅色的東西。",
+    "timerSec": 15
+  },
+  {
+    "id": "LS-03",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "學小狗叫一聲",
+    "emoji": "🐶",
+    "prompt": "聽到指令立刻回答「汪！」",
+    "timerSec": 15
+  },
+  {
+    "id": "LS-04",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "拍手 → 摸鼻子",
+    "emoji": "👃",
+    "prompt": "連續完成兩個動作：先拍手一下，再摸鼻子。",
+    "timerSec": 15
+  },
+  {
+    "id": "LS-05",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "反著做：說坐下就站好",
+    "emoji": "🧍",
+    "prompt": "大人說「坐下」你要站直，說「站好」要坐下！",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-06",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "數到 3 再轉圈",
+    "emoji": "🌀",
+    "prompt": "心裡默數 1、2、3 後原地轉一圈。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-07",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "三連擊指令",
+    "emoji": "⚡",
+    "prompt": "依序完成：摸耳朵 → 拍手 → 說出今天的日期。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-08",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "聽數字比大小",
+    "emoji": "🔢",
+    "prompt": "大人念兩個數字，你要立刻說出比較大的那一個。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-09",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "秘密口令反應",
+    "emoji": "🤫",
+    "prompt": "只有聽到「香蕉」才能舉手，聽到其他水果不能動！",
+    "timerSec": 25
+  },
+  {
+    "id": "MM-01",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "蘋果、香蕉",
+    "emoji": "🍌",
+    "items": [
+      "🍎 蘋果",
+      "🍌 香蕉"
+    ],
+    "prompt": "看 5 秒後蓋起來，說出剛剛有哪兩個水果？",
+    "timerSec": 10
+  },
+  {
+    "id": "MM-02",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字 2 - 7",
+    "emoji": "🔢",
+    "items": [
+      "2",
+      "7"
+    ],
+    "prompt": "記住這兩個數字並唸出來。",
+    "timerSec": 10
+  },
+  {
+    "id": "MM-03",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "貓咪、星星",
+    "emoji": "⭐",
+    "items": [
+      "🐱 貓咪",
+      "⭐ 星星"
+    ],
+    "prompt": "記住這兩個圖案，閉眼再說一次。",
+    "timerSec": 10
+  },
+  {
+    "id": "MM-04",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "三個日常物品",
+    "emoji": "🎒",
+    "items": [
+      "👟 鞋子",
+      "🥛 杯子",
+      "📘 書本"
+    ],
+    "prompt": "記住順序，遮住後依序說出來。",
+    "timerSec": 12
+  },
+  {
+    "id": "MM-05",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "四位密碼",
+    "emoji": "🔐",
+    "items": [
+      "3",
+      "8",
+      "1",
+      "6"
+    ],
+    "prompt": "看一眼記住這組四位數。",
+    "timerSec": 12
+  },
+  {
+    "id": "MM-06",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "動作記憶組",
+    "emoji": "🧩",
+    "items": [
+      "👋 揮手",
+      "🙆 舉手",
+      "👏 拍手"
+    ],
+    "prompt": "依序把這三個動作做一遍。",
+    "timerSec": 15
+  },
+  {
+    "id": "MM-07",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "五個物品大挑戰",
+    "emoji": "🧺",
+    "items": [
+      "🍓 草莓",
+      "🚗 汽車",
+      "🎈 氣球",
+      "🔑 鑰匙",
+      "🌙 月亮"
+    ],
+    "prompt": "看 8 秒後蓋住，能說出幾個就算過關！",
+    "timerSec": 15
+  },
+  {
+    "id": "MM-08",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "倒背數字",
+    "emoji": "🔁",
+    "items": [
+      "4",
+      "9",
+      "2",
+      "5"
+    ],
+    "prompt": "記住後「從後面念回來」（5-2-9-4）。",
+    "timerSec": 15
+  },
+  {
+    "id": "MM-09",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "四步連鎖動作",
+    "emoji": "🎯",
+    "items": [
+      "👃 摸鼻",
+      "👂 摸耳",
+      "👏 拍手",
+      "🫡 敬禮"
+    ],
+    "prompt": "不看提示，完整做完四個動作。",
+    "timerSec": 20
+  },
+  {
+    "id": "FN-01",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一件黃色的東西",
+    "emoji": "💛",
+    "prompt": "在客廳或房間裡找出黃色物品拿給大家看。",
+    "timerSec": 20
+  },
+  {
+    "id": "FN-02",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一本有圖畫的書",
+    "emoji": "📚",
+    "prompt": "去書櫃或桌上找一本繪本或書。",
+    "timerSec": 25
+  },
+  {
+    "id": "FN-03",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一雙襪子",
+    "emoji": "🧦",
+    "prompt": "找出任何一隻襪子回來。",
+    "timerSec": 20
+  },
+  {
+    "id": "FN-04",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找圓形的物品",
+    "emoji": "⭕",
+    "prompt": "找出一個圓圓的東西（不能是球喔！）。",
+    "timerSec": 25
+  },
+  {
+    "id": "FN-05",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找會發光的東西",
+    "emoji": "🔦",
+    "prompt": "找出手電筒、檯燈或有燈號的物品。",
+    "timerSec": 25
+  },
+  {
+    "id": "FN-06",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找軟綿綿的東西",
+    "emoji": "🧸",
+    "prompt": "找出抱枕、玩偶或毛巾。",
+    "timerSec": 25
+  },
+  {
+    "id": "FN-07",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "兩個條件尋物",
+    "emoji": "🕵️",
+    "prompt": "找出「藍色的」且「可以裝東西」的物品。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-08",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找有英文字或數字的物品",
+    "emoji": "🔤",
+    "prompt": "找出包裝、時鐘或積木上有字或數字的東西。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-09",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找三樣不同材質的東西",
+    "emoji": "🧱",
+    "prompt": "木頭、塑膠、布料各找一樣拿回來。",
+    "timerSec": 40
+  },
+  {
+    "id": "NS-01",
+    "game": "notsmile",
+    "difficulty": "簡單",
+    "title": "瞪大眼睛看家人",
+    "emoji": "👀",
+    "prompt": "盯著哥哥或央央看 10 秒，不能笑也不能眨眼太久。",
+    "timerSec": 10
+  },
+  {
+    "id": "NS-02",
+    "game": "notsmile",
+    "difficulty": "簡單",
+    "title": "嘟嘴機器人",
+    "emoji": "🤖",
+    "prompt": "嘟起嘴巴裝酷 10 秒，撐住不笑！",
+    "timerSec": 10
+  },
+  {
+    "id": "NS-03",
+    "game": "notsmile",
+    "difficulty": "簡單",
+    "title": "放空發呆臉",
+    "emoji": "😐",
+    "prompt": "擺出最平靜的表情 10 秒。",
+    "timerSec": 10
+  },
+  {
+    "id": "NS-04",
+    "game": "notsmile",
+    "difficulty": "普通",
+    "title": "聽笑話憋笑",
+    "emoji": "🤐",
+    "prompt": "讓家人對你講一句好笑的話，撐 15 秒不笑。",
+    "timerSec": 15
+  },
+  {
+    "id": "NS-05",
+    "game": "notsmile",
+    "difficulty": "普通",
+    "title": "互看鬼臉大賽",
+    "emoji": "😜",
+    "prompt": "對方做鬼臉，你必須保持撲克臉 15 秒。",
+    "timerSec": 15
+  },
+  {
+    "id": "NS-06",
+    "game": "notsmile",
+    "difficulty": "普通",
+    "title": "假裝在開重要會議",
+    "emoji": "💼",
+    "prompt": "嚴肅點頭說「嗯，很有道理」，不能笑場。",
+    "timerSec": 15
+  },
+  {
+    "id": "NS-07",
+    "game": "notsmile",
+    "difficulty": "困難",
+    "title": "被誇獎憋笑挑戰",
+    "emoji": "🥰",
+    "prompt": "家人輪流誇獎你超可愛、超聰明，撐 20 秒不笑。",
+    "timerSec": 20
+  },
+  {
+    "id": "NS-08",
+    "game": "notsmile",
+    "difficulty": "困難",
+    "title": "模仿打噴嚏前兆",
+    "emoji": "🤧",
+    "prompt": "吸氣皺鼻但不能真的笑出來，維持 15 秒。",
+    "timerSec": 15
+  },
+  {
+    "id": "NS-09",
+    "game": "notsmile",
+    "difficulty": "困難",
+    "title": "雙人對視憋笑",
+    "emoji": "😶",
+    "prompt": "哥哥和央央面對面看彼此 20 秒，先笑的人輸！",
+    "timerSec": 20
+  },
+  {
+    "id": "SD-01",
+    "game": "sound",
+    "difficulty": "簡單",
+    "title": "小貓咪喵喵叫",
+    "emoji": "🐱",
+    "prompt": "模仿撒嬌的小貓叫聲。",
+    "timerSec": 10
+  },
+  {
+    "id": "SD-02",
+    "game": "sound",
+    "difficulty": "簡單",
+    "title": "警車鳴笛聲",
+    "emoji": "🚨",
+    "prompt": "模仿「嗚～喔～嗚～喔～」的聲音。",
+    "timerSec": 10
+  },
+  {
+    "id": "SD-03",
+    "game": "sound",
+    "difficulty": "簡單",
+    "title": "小鴨子嘎嘎叫",
+    "emoji": "🦆",
+    "prompt": "模仿小鴨子走路配叫聲。",
+    "timerSec": 10
+  },
+  {
+    "id": "SD-04",
+    "game": "sound",
+    "difficulty": "普通",
+    "title": "火車進站聲",
+    "emoji": "🚂",
+    "prompt": "先氣笛聲，再模仿喀擦喀擦慢慢停下來。",
+    "timerSec": 15
+  },
+  {
+    "id": "SD-05",
+    "game": "sound",
+    "difficulty": "普通",
+    "title": "吹泡泡與破掉",
+    "emoji": "🫧",
+    "prompt": "用聲音演出吹出大泡泡再「啵」破掉。",
+    "timerSec": 15
+  },
+  {
+    "id": "SD-06",
+    "game": "sound",
+    "difficulty": "普通",
+    "title": "下雨變打雷",
+    "emoji": "🌧️",
+    "prompt": "從滴滴答答變成轟隆隆！",
+    "timerSec": 15
+  },
+  {
+    "id": "SD-07",
+    "game": "sound",
+    "difficulty": "困難",
+    "title": "叢林動物大合唱",
+    "emoji": "🐒",
+    "prompt": "連續模仿猴子、大象、鳥叫三種聲音。",
+    "timerSec": 20
+  },
+  {
+    "id": "SD-08",
+    "game": "sound",
+    "difficulty": "困難",
+    "title": "微波爐叮一聲＋開門",
+    "emoji": "🍽️",
+    "prompt": "演出加熱嗡嗡聲、叮一聲、還有食物熱氣聲。",
+    "timerSec": 20
+  },
+  {
+    "id": "SD-09",
+    "game": "sound",
+    "difficulty": "困難",
+    "title": "用聲音講一段心情",
+    "emoji": "🎶",
+    "prompt": "只能用「喔～啊～嗯～」的音調表達開心到難過。",
+    "timerSec": 20
+  },
+  {
+    "id": "RD-01",
+    "game": "riddle",
+    "difficulty": "簡單",
+    "title": "什麼東西越洗越髒？",
+    "emoji": "🚿",
+    "answer": "水！",
+    "prompt": "想一想，洗完澡後它變什麼樣了？"
+  },
+  {
+    "id": "RD-02",
+    "game": "riddle",
+    "difficulty": "簡單",
+    "title": "什麼門永遠關不起來？",
+    "emoji": "🚪",
+    "answer": "球門／龍門！",
+    "prompt": "踢足球時會看到的門。"
+  },
+  {
+    "id": "RD-03",
+    "game": "riddle",
+    "difficulty": "簡單",
+    "title": "哪一種水果最喜歡黏人？",
+    "emoji": "🍓",
+    "answer": "黏TT的……其實是芭樂（台語諧音梗可換：奇異果？不對，是釋迦？笑一笑就好）",
+    "prompt": "提示：也可以自己發明一個好笑的答案！"
+  },
+  {
+    "id": "RD-04",
+    "game": "riddle",
+    "difficulty": "普通",
+    "title": "什麼車不能開也不能坐？",
+    "emoji": "🚗",
+    "answer": "風車／摩天輪／算盤車（或撲克牌的車）！",
+    "prompt": "不在馬路上跑的車。"
+  },
+  {
+    "id": "RD-05",
+    "game": "riddle",
+    "difficulty": "普通",
+    "title": "白白的身體，黑黑的點點，像星星又不是星星？",
+    "emoji": "🐼",
+    "answer": "熊貓（貓熊）！",
+    "prompt": "喜歡吃竹子的可愛動物。"
+  },
+  {
+    "id": "RD-06",
+    "game": "riddle",
+    "difficulty": "普通",
+    "title": "有頭無腳，有眼無眉，會走會跳？",
+    "emoji": "🐸",
+    "answer": "青蛙（或玩具彈跳球）！",
+    "prompt": "猜猜看是什麼。"
+  },
+  {
+    "id": "RD-07",
+    "game": "riddle",
+    "difficulty": "困難",
+    "title": "小明走進黑暗的房間，手上有火柴，先點什麼最亮？",
+    "emoji": "🕯️",
+    "answer": "火柴！",
+    "prompt": "別想太複雜，看題目第一句。"
+  },
+  {
+    "id": "RD-08",
+    "game": "riddle",
+    "difficulty": "困難",
+    "title": "哪一個月有 28 天？",
+    "emoji": "📅",
+    "answer": "每個月都有 28 天！",
+    "prompt": "不是只有二月喔。"
+  },
+  {
+    "id": "RD-09",
+    "game": "riddle",
+    "difficulty": "困難",
+    "title": "一隻公雞在屋頂上下蛋，蛋會往哪邊掉？",
+    "emoji": "🐓",
+    "answer": "公雞不會下蛋！",
+    "prompt": "先檢查前提對不對。"
+  },
+  {
+    "id": "ST-01",
+    "game": "story",
+    "difficulty": "簡單",
+    "title": "會飛的小餅乾",
+    "emoji": "🍪",
+    "prompt": "「今天早餐桌上，有一塊餅乾突然長出小翅膀……」換下一個人接一句！"
+  },
+  {
+    "id": "ST-02",
+    "game": "story",
+    "difficulty": "簡單",
+    "title": "迷路的恐龍",
+    "emoji": "🦕",
+    "prompt": "「一隻小恐龍走進了我們的客廳，看到沙發說……」"
+  },
+  {
+    "id": "ST-03",
+    "game": "story",
+    "difficulty": "簡單",
+    "title": "彩虹溜滑梯",
+    "emoji": "🌈",
+    "prompt": "「下雨後天空出現溜滑梯，小熊溜下去發現……」"
+  },
+  {
+    "id": "ST-04",
+    "game": "story",
+    "difficulty": "普通",
+    "title": "會說話的鞋子",
+    "emoji": "👟",
+    "prompt": "「出門前鞋子突然喊著：今天我想去海邊，因為……」"
+  },
+  {
+    "id": "ST-05",
+    "game": "story",
+    "difficulty": "普通",
+    "title": "魔法冰箱",
+    "emoji": "🧊",
+    "prompt": "「半夜打開冰箱，裡面的布丁竟然在開派對……」"
+  },
+  {
+    "id": "ST-06",
+    "game": "story",
+    "difficulty": "普通",
+    "title": "雲朵棉花糖",
+    "emoji": "☁️",
+    "prompt": "「天空飄來一朵香草口味的雲，大家拿湯匙舀了一口……」"
+  },
+  {
+    "id": "ST-07",
+    "game": "story",
+    "difficulty": "困難",
+    "title": "時間倒轉的十分鐘",
+    "emoji": "⏳",
+    "prompt": "「時鐘突然倒轉 10 分鐘，哥哥發現牛奶又變回……」"
+  },
+  {
+    "id": "ST-08",
+    "game": "story",
+    "difficulty": "困難",
+    "title": "動物園交換日",
+    "emoji": "🦁",
+    "prompt": "「今天動物和人類互換身分，園長正在籠子外餵……」"
+  },
+  {
+    "id": "ST-09",
+    "game": "story",
+    "difficulty": "困難",
+    "title": "藏在抽屜的傳送門",
+    "emoji": "🚪",
+    "prompt": "「拉開書桌抽屜，裡面吹出冷風，還有一張紙條寫著……」"
+  },
+  {
+    "id": "SP-01",
+    "game": "speed",
+    "difficulty": "簡單",
+    "title": "10 秒拍手 15 下",
+    "emoji": "👏",
+    "prompt": "按下開始，在 10 秒內盡量拍手！",
+    "timerSec": 10
+  },
+  {
+    "id": "SP-02",
+    "game": "speed",
+    "difficulty": "簡單",
+    "title": "15 秒說出 3 種動物",
+    "emoji": "🐾",
+    "prompt": "時間到之前說出 3 種動物名稱。",
+    "timerSec": 15
+  },
+  {
+    "id": "SP-03",
+    "game": "speed",
+    "difficulty": "簡單",
+    "title": "15 秒比出 1 到 5",
+    "emoji": "🖐️",
+    "prompt": "用手指依序比出 1、2、3、4、5。",
+    "timerSec": 15
+  },
+  {
+    "id": "SP-04",
+    "game": "speed",
+    "difficulty": "普通",
+    "title": "20 秒找兩支湯匙或筆",
+    "emoji": "✏️",
+    "prompt": "快去拿兩支筆或湯匙回來放好。",
+    "timerSec": 20
+  },
+  {
+    "id": "SP-05",
+    "game": "speed",
+    "difficulty": "普通",
+    "title": "15 秒倒數 10 到 1",
+    "emoji": "🔟",
+    "prompt": "清楚大聲地從 10 數到 1。",
+    "timerSec": 15
+  },
+  {
+    "id": "SP-06",
+    "game": "speed",
+    "difficulty": "普通",
+    "title": "20 秒說出 5 個食物",
+    "emoji": "🍕",
+    "prompt": "不能重複，說出 5 種吃的。",
+    "timerSec": 20
+  },
+  {
+    "id": "SP-07",
+    "game": "speed",
+    "difficulty": "困難",
+    "title": "20 秒繞口令挑戰",
+    "emoji": "👅",
+    "prompt": "念「四是四，十是十」3 次不吃螺絲。",
+    "timerSec": 20
+  },
+  {
+    "id": "SP-08",
+    "game": "speed",
+    "difficulty": "困難",
+    "title": "25 秒收集 3 種顏色物品",
+    "emoji": "🎨",
+    "prompt": "紅、黃、藍各拿一樣物品回來。",
+    "timerSec": 25
+  },
+  {
+    "id": "SP-09",
+    "game": "speed",
+    "difficulty": "困難",
+    "title": "20 秒完成 5 個蹲起＋拍手",
+    "emoji": "🔥",
+    "prompt": "蹲下站起拍手算 1 下，完成 5 下。",
+    "timerSec": 20
+  }
+]

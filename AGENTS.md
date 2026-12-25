@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Local-only family game app: no sign-in, no backend; scores persist in localStorage (read in useEffect, never during render). Why: home use on one device.
+- Question bank lives in src/data/questions.json; game rules (draw, stars) are pure functions in src/lib/game-logic.ts with tests in src/test/. Why: content grows without touching UI.
+- Installable via manifest only (public/manifest.json + head tags in __root.tsx); no service worker. Why: offline was not requested and workers break previews.
