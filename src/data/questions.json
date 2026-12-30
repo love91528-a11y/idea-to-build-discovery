@@ -1098,5 +1098,4167 @@
     "emoji": "🧺",
     "prompt": "紅色圓球、藍色圓球、紅色方塊、藍色方塊，先按顏色分組，再按形狀分組。",
     "answer": "按顏色：紅色圓球與紅色方塊一組，藍色圓球與藍色方塊一組；按形狀：兩個圓球一組，兩個方塊一組。"
+  },
+  {
+    "id": "CH-10",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "小貓洗臉",
+    "emoji": "🎭",
+    "prompt": "用手當貓掌，輕輕擦擦臉。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-11",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "小狗搖尾巴",
+    "emoji": "🎭",
+    "prompt": "雙手放在身後，模仿尾巴搖動。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-12",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "兔子吃草",
+    "emoji": "🎭",
+    "prompt": "用手比長耳朵，再假裝嚼草。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-13",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "小鳥拍翅膀",
+    "emoji": "🎭",
+    "prompt": "雙臂當翅膀，輕輕拍動。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-14",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "企鵝散步",
+    "emoji": "🎭",
+    "prompt": "雙手貼身，小步左右搖擺。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-15",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "烏龜縮頭",
+    "emoji": "🎭",
+    "prompt": "慢慢縮起脖子，再探頭看看。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-16",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "魚兒游泳",
+    "emoji": "🎭",
+    "prompt": "雙手合起來，左右擺出游泳姿勢。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-17",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "蝴蝶飛舞",
+    "emoji": "🎭",
+    "prompt": "手腕交疊，手指當翅膀輕輕開合。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-18",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "猩猩吃香蕉",
+    "emoji": "🎭",
+    "prompt": "假裝剝香蕉，再開心吃一口。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-19",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "獅子睡覺",
+    "emoji": "🎭",
+    "prompt": "伸個懶腰，雙手當枕頭閉眼休息。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-20",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "熊貓吃竹子",
+    "emoji": "🎭",
+    "prompt": "坐好，假裝抱著竹子慢慢咬。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-21",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "小鴨搖擺",
+    "emoji": "🎭",
+    "prompt": "雙手當小翅膀，小步搖擺。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-22",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "穿鞋子",
+    "emoji": "🎭",
+    "prompt": "假裝把腳放進鞋裡，再拉好鞋帶。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-23",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "戴帽子",
+    "emoji": "🎭",
+    "prompt": "雙手拿起想像中的帽子，戴在頭上。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-24",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "梳頭髮",
+    "emoji": "🎭",
+    "prompt": "用手當梳子，輕輕梳頭。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-25",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "洗手",
+    "emoji": "🎭",
+    "prompt": "假裝開水龍頭，搓搓手心與手背。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-26",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "擦桌子",
+    "emoji": "🎭",
+    "prompt": "拿想像中的抹布，左右擦桌面。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-27",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "喝水",
+    "emoji": "🎭",
+    "prompt": "拿起想像中的杯子，慢慢喝一口。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-28",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "吃麵條",
+    "emoji": "🎭",
+    "prompt": "用想像中的筷子，夾起長麵條吃。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-29",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "看書",
+    "emoji": "🎭",
+    "prompt": "雙手當書，翻頁並認真閱讀。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-30",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "畫畫",
+    "emoji": "🎭",
+    "prompt": "拿想像中的畫筆，在空中畫圖。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-31",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "打電話",
+    "emoji": "🎭",
+    "prompt": "用手當電話，放耳邊假裝聽。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-32",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "照鏡子",
+    "emoji": "🎭",
+    "prompt": "對著想像中的鏡子，整理頭髮與衣領。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-33",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "刷地板",
+    "emoji": "🎭",
+    "prompt": "站穩，用想像中的刷子來回刷。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-34",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "澆花",
+    "emoji": "🎭",
+    "prompt": "拿想像中的澆水壺，慢慢給花澆水。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-35",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "吹泡泡",
+    "emoji": "🎭",
+    "prompt": "拿想像中的泡泡棒，輕吹後伸手接泡泡。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-36",
+    "game": "charades",
+    "difficulty": "簡單",
+    "title": "吃冰淇淋",
+    "emoji": "🎭",
+    "prompt": "假裝拿著甜筒，舔一口再露出開心表情。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 30
+  },
+  {
+    "id": "CH-37",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "廚師炒菜",
+    "emoji": "🎭",
+    "prompt": "先切想像中的菜，再握鍋鏟翻炒。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-38",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "醫生聽心跳",
+    "emoji": "🎭",
+    "prompt": "戴上想像中的聽診器，認真聽心跳。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-39",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "老師上課",
+    "emoji": "🎭",
+    "prompt": "在空中寫字，再指向想像中的學生。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-40",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "郵差送信",
+    "emoji": "🎭",
+    "prompt": "拿起信件，走到門前假裝投遞。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-41",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "攝影師拍照",
+    "emoji": "🎭",
+    "prompt": "雙手當相機，對焦後按快門。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-42",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "理髮師剪髮",
+    "emoji": "🎭",
+    "prompt": "用手指當剪刀，假裝修剪再梳頭。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-43",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "園丁種花",
+    "emoji": "🎭",
+    "prompt": "假裝挖小洞、放種子，再蓋土澆水。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-44",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "司機開公車",
+    "emoji": "🎭",
+    "prompt": "轉想像中的方向盤，再按鈴開車門。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-45",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "指揮家帶樂團",
+    "emoji": "🎭",
+    "prompt": "用手當指揮棒，示意開始與停止。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-46",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "畫家調顏色",
+    "emoji": "🎭",
+    "prompt": "先調想像中的顏料，再畫一幅畫。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-47",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "牙醫檢查牙齒",
+    "emoji": "🎭",
+    "prompt": "請想像中的病人張嘴，再仔細檢查。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-48",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "裁縫量衣服",
+    "emoji": "🎭",
+    "prompt": "拉出想像中的皮尺，量肩膀再縫衣。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-49",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "修理腳踏車",
+    "emoji": "🎭",
+    "prompt": "假裝檢查輪胎，再打氣與轉車輪。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-50",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "放風箏",
+    "emoji": "🎭",
+    "prompt": "握住想像中的線，抬頭觀察風箏再收線。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-51",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "划小船",
+    "emoji": "🎭",
+    "prompt": "坐穩，雙手當船槳輪流划動。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-52",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "打桌球",
+    "emoji": "🎭",
+    "prompt": "握想像中的球拍，接球後再發球。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-53",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "射箭比賽",
+    "emoji": "🎭",
+    "prompt": "站穩，拉想像中的弓瞄準再鬆手。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-54",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "釣魚等待",
+    "emoji": "🎭",
+    "prompt": "拋出想像中的魚線，等一等再慢慢收線。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-55",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "包水餃",
+    "emoji": "🎭",
+    "prompt": "放想像中的餡，折皮再捏邊。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-56",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "揉麵團",
+    "emoji": "🎭",
+    "prompt": "雙手假裝揉麵，再把麵團壓平。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-57",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "搭帳篷",
+    "emoji": "🎭",
+    "prompt": "展開想像中的帳篷，再把支架組好。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-58",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "坐雲霄飛車",
+    "emoji": "🎭",
+    "prompt": "坐穩抓好想像中的把手，用表情演出上升與下降。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-59",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "堆雪人",
+    "emoji": "🎭",
+    "prompt": "假裝滾雪球，再放鼻子和帽子。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-60",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "雪地滑雪",
+    "emoji": "🎭",
+    "prompt": "站穩，用想像中的雪杖往後推，身體輕輕左右擺。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-61",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "潛水看魚",
+    "emoji": "🎭",
+    "prompt": "用手比潛水鏡，再輕輕擺手游泳。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-62",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "搬家整理箱子",
+    "emoji": "🎭",
+    "prompt": "假裝把書放進空箱子，再封好箱蓋。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-63",
+    "game": "charades",
+    "difficulty": "普通",
+    "title": "買菜結帳",
+    "emoji": "🎭",
+    "prompt": "挑想像中的蔬菜，再拿錢付款。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 40
+  },
+  {
+    "id": "CH-64",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "雨傘被風吹翻",
+    "emoji": "🎭",
+    "prompt": "假裝撐傘走路，突然傘翻了，努力把傘翻回來。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-65",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "找不到眼鏡",
+    "emoji": "🎭",
+    "prompt": "先瞇眼找東西，摸頭才發現眼鏡就在頭上。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-66",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "電梯停在半路",
+    "emoji": "🎭",
+    "prompt": "假裝按樓層鈕，忽然停住，再按求助鈕等待。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-67",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "冰淇淋融化了",
+    "emoji": "🎭",
+    "prompt": "開心拿甜筒，發現滴下來，急忙用想像中的紙巾接住。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-68",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "機器人快沒電",
+    "emoji": "🎭",
+    "prompt": "像機器人走路，動作越來越慢，插上想像中的電線後恢復。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-69",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "太空人修太空船",
+    "emoji": "🎭",
+    "prompt": "用慢動作漂浮，拿想像中的工具修理，再比成功手勢。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-70",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "偵探追查腳印",
+    "emoji": "🎭",
+    "prompt": "拿想像中的放大鏡看地面，沿腳印走，突然發現線索。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-71",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "馴獸師遇到打瞌睡的獅子",
+    "emoji": "🎭",
+    "prompt": "指揮想像中的獅子表演，發現牠睡了，輕輕示意叫醒。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-72",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "廚師忘了加鹽",
+    "emoji": "🎭",
+    "prompt": "試喝想像中的湯，皺眉思考，加鹽後再試喝點頭。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-73",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "郵差送錯地址",
+    "emoji": "🎭",
+    "prompt": "看信封、敲門，被提醒後驚訝，再重新找地址。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-74",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "魔法掃把不聽話",
+    "emoji": "🎭",
+    "prompt": "假裝握掃把掃地，掃把突然自己跑，努力抓回來。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-75",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "旅行箱卡住了",
+    "emoji": "🎭",
+    "prompt": "假裝拉箱子，突然卡住，檢查輪子再重新拉動。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-76",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "舞者忘記舞步",
+    "emoji": "🎭",
+    "prompt": "跳兩個簡單舞步，突然停下思考，再自信接著跳。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-77",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "探險家發現寶箱",
+    "emoji": "🎭",
+    "prompt": "小心觀察四周，找到箱子，打開後露出驚喜表情。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-78",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "畫家被小貓搗蛋",
+    "emoji": "🎭",
+    "prompt": "假裝畫畫，小貓踩過畫布，先驚訝再把腳印變成圖案。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-79",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "麵包師遇到膨脹麵團",
+    "emoji": "🎭",
+    "prompt": "揉想像中的麵團，看它越變越大，趕快找大盆子裝。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-80",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "漁夫釣到舊靴子",
+    "emoji": "🎭",
+    "prompt": "耐心釣魚，用力收線，看到想像中的靴子後露出疑惑表情。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-81",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "園丁發現會跳舞的花",
+    "emoji": "🎭",
+    "prompt": "假裝澆花，花突然搖擺，先驚訝再跟著輕輕跳舞。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-82",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "演員拿錯道具",
+    "emoji": "🎭",
+    "prompt": "準備演打電話，拿到想像中的香蕉，疑惑後假裝用香蕉通話。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-83",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "小偷被自己的影子嚇到",
+    "emoji": "🎭",
+    "prompt": "踮腳小步走，看見影子嚇一跳，發現是自己後鬆口氣。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-84",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "國王的皇冠太大",
+    "emoji": "🎭",
+    "prompt": "戴想像中的皇冠，一直滑下來，最後用手扶著走。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-85",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "趕車卻忘記車票",
+    "emoji": "🎭",
+    "prompt": "看想像中的時鐘著急，摸口袋找票，再鬆口氣拿出票。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-86",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "鞋帶一直鬆開",
+    "emoji": "🎭",
+    "prompt": "假裝繫好鞋帶，走兩小步又鬆了，重新綁緊再檢查。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-87",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "拍照時打噴嚏",
+    "emoji": "🎭",
+    "prompt": "擺好拍照姿勢，忍住噴嚏，最後用手肘遮口演出打噴嚏。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-88",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "雪人遇到暖陽",
+    "emoji": "🎭",
+    "prompt": "先僵直站立，再慢慢軟下來，最後坐好演出融化。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-89",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "海盜看不懂地圖",
+    "emoji": "🎭",
+    "prompt": "展開想像中的地圖，轉來轉去，最後發現拿反了。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "CH-90",
+    "game": "charades",
+    "difficulty": "困難",
+    "title": "魔術師的帽子空了",
+    "emoji": "🎭",
+    "prompt": "自信拿帽子變魔術，發現沒東西，再偷偷找出想像中的花。用動作和表情讓家人猜，不說話、不發出提示聲；道具全部用想像的。",
+    "category": "動作表演",
+    "timerSec": 45
+  },
+  {
+    "id": "BD-10",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙肩輕輕上提",
+    "emoji": "🤸",
+    "prompt": "雙腳站穩，雙肩慢慢提起再放鬆，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-11",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙手握拳再張開",
+    "emoji": "🤸",
+    "prompt": "雙手握拳再張開，慢慢做 5 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-12",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "腳跟抬起放下",
+    "emoji": "🤸",
+    "prompt": "扶穩椅背，雙腳腳跟一起抬起再放下，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-13",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "坐姿伸直雙腿",
+    "emoji": "🤸",
+    "prompt": "坐穩椅子，雙腿慢慢向前伸直再收回，做 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-14",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "手腕畫小圈",
+    "emoji": "🤸",
+    "prompt": "雙手向前，手腕各畫 3 個小圈。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-15",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "腳踝輕輕轉圈",
+    "emoji": "🤸",
+    "prompt": "坐穩椅子，兩隻腳踝各慢慢畫 3 個小圈。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-16",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙手左右擺",
+    "emoji": "🤸",
+    "prompt": "站穩，雙臂像鐘擺一樣輕擺 5 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-17",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "坐姿抬右膝",
+    "emoji": "🤸",
+    "prompt": "坐穩，把右膝輕輕抬起再放下，做 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-18",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "坐姿抬左膝",
+    "emoji": "🤸",
+    "prompt": "坐穩，把左膝輕輕抬起再放下，做 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-19",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙手抱抱自己",
+    "emoji": "🤸",
+    "prompt": "雙手輕抱自己的肩膀，停 3 秒再放開。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-20",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙臂向兩側展開",
+    "emoji": "🤸",
+    "prompt": "慢慢展開雙臂再放下，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-21",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "掌心向上翻",
+    "emoji": "🤸",
+    "prompt": "雙肘靠身體，掌心翻上再翻下，做 5 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-22",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙手推向前",
+    "emoji": "🤸",
+    "prompt": "雙手慢慢向前伸出再收回，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-23",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙手放腰站直",
+    "emoji": "🤸",
+    "prompt": "雙手放腰，舒服地站直 5 秒。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-24",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "坐姿腳尖點地",
+    "emoji": "🤸",
+    "prompt": "坐穩，用兩腳腳尖輪流點地，共 6 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-25",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "兩手指尖碰一碰",
+    "emoji": "🤸",
+    "prompt": "雙手放胸前，左右指尖輕碰再分開，做 5 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-26",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "右手輕拍左肩",
+    "emoji": "🤸",
+    "prompt": "用右手輕拍左肩 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-27",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "左手輕拍右肩",
+    "emoji": "🤸",
+    "prompt": "用左手輕拍右肩 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-28",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "坐姿雙手摸膝蓋",
+    "emoji": "🤸",
+    "prompt": "坐穩，雙手摸膝蓋再放到腿上，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-29",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "手臂像小火車",
+    "emoji": "🤸",
+    "prompt": "站穩，兩手在身旁慢慢前後擺 6 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-30",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙掌合十再分開",
+    "emoji": "🤸",
+    "prompt": "雙掌胸前合十，慢慢分開，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-31",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "一手比圓圈",
+    "emoji": "🤸",
+    "prompt": "用拇指和食指比圓圈，換另一手做一次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-32",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "手指輪流彎曲",
+    "emoji": "🤸",
+    "prompt": "從拇指到小指依序彎下，再張開。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-33",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "坐姿右腳向前點",
+    "emoji": "🤸",
+    "prompt": "坐穩，右腳輕輕向前點地再收回，做 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-34",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "坐姿左腳向前點",
+    "emoji": "🤸",
+    "prompt": "坐穩，左腳輕輕向前點地再收回，做 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-35",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "雙肘慢慢彎直",
+    "emoji": "🤸",
+    "prompt": "雙臂在身旁，彎曲手肘再伸直，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-36",
+    "game": "body",
+    "difficulty": "簡單",
+    "title": "小樹輕輕擺",
+    "emoji": "🤸",
+    "prompt": "雙腳站穩，雙手放腰，上身小幅左右擺 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 20
+  },
+  {
+    "id": "BD-37",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "手臂前伸再側展",
+    "emoji": "🤸",
+    "prompt": "雙臂前伸，再向兩側展開，最後放下，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-38",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "踮腳後放鬆肩膀",
+    "emoji": "🤸",
+    "prompt": "扶椅背，抬腳跟再放下，接著提肩放鬆，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-39",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "坐姿抬膝再伸腿",
+    "emoji": "🤸",
+    "prompt": "坐穩，右膝抬起放下，再伸直右腿收回；換左腿做一次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-40",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "兩側小步加揮手",
+    "emoji": "🤸",
+    "prompt": "向右小步一步再揮手，回原位；向左也做一次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-41",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "拍膝再張開手掌",
+    "emoji": "🤸",
+    "prompt": "坐穩，拍兩下膝蓋，再張開雙掌，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-42",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "手掌翻轉接握拳",
+    "emoji": "🤸",
+    "prompt": "掌心朝上再朝下，然後握拳張開，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-43",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "右腳點地左手舉起",
+    "emoji": "🤸",
+    "prompt": "右腳向前輕點地，同時左手舉起，再收回，做 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-44",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "左腳點地右手舉起",
+    "emoji": "🤸",
+    "prompt": "左腳向前輕點地，同時右手舉起，再收回，做 3 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-45",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "肩膀提起手臂展開",
+    "emoji": "🤸",
+    "prompt": "提肩放鬆後，雙臂展開再放下，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-46",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "坐姿前點後收",
+    "emoji": "🤸",
+    "prompt": "坐穩，右腳向前點、收回，再左腳向前點、收回，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-47",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "手指圓圈換手",
+    "emoji": "🤸",
+    "prompt": "右手比圓圈、左手張開，再交換手勢，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-48",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "雙手交疊再展開",
+    "emoji": "🤸",
+    "prompt": "胸前雙手交疊，再向兩側展開，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-49",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "前伸手掌拍肩",
+    "emoji": "🤸",
+    "prompt": "雙手向前伸，再雙手輕碰自己的肩膀，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-50",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "小步前進後退",
+    "emoji": "🤸",
+    "prompt": "前方留足空間，向前兩小步，再向後兩小步，做 2 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-51",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "坐姿抬腳跟拍掌",
+    "emoji": "🤸",
+    "prompt": "坐穩，雙腳腳跟抬起放下，再拍掌一次，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-52",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "兩手輪流摸膝",
+    "emoji": "🤸",
+    "prompt": "坐穩，右手摸右膝，再左手摸左膝，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-53",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "雙肘彎曲開合",
+    "emoji": "🤸",
+    "prompt": "兩肘彎曲，前臂向內合再向外開，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-54",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "頭頂合掌胸前合掌",
+    "emoji": "🤸",
+    "prompt": "雙手慢慢在頭頂合掌，再到胸前合掌，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-55",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "手腕轉圈握拳",
+    "emoji": "🤸",
+    "prompt": "手腕各畫兩圈，再握拳張開，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-56",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "腳尖點左右",
+    "emoji": "🤸",
+    "prompt": "扶椅背，右腳向右點地收回，左腳向左點地收回，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-57",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "坐姿展臂抬膝",
+    "emoji": "🤸",
+    "prompt": "坐穩，雙臂展開再放下，接著兩膝輪流輕抬一次，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-58",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "交替摸肩與腰",
+    "emoji": "🤸",
+    "prompt": "雙手碰肩，再碰腰，交替做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-59",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "側伸一手看手掌",
+    "emoji": "🤸",
+    "prompt": "右手側伸，用眼睛看手掌再收回，換左手做，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-60",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "手掌向前向上",
+    "emoji": "🤸",
+    "prompt": "雙掌向前推，再翻向上收回，做 4 次。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-61",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "前點腳配張手",
+    "emoji": "🤸",
+    "prompt": "右腳前點時雙手張開，收腳時握拳，換左腳，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-62",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "肩膀前後小圈",
+    "emoji": "🤸",
+    "prompt": "雙肩慢慢向前繞 3 小圈，再向後繞 3 小圈。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-63",
+    "game": "body",
+    "difficulty": "普通",
+    "title": "坐姿膝蓋開合",
+    "emoji": "🤸",
+    "prompt": "坐穩，雙腳踩地，膝蓋小幅分開再合起，接著拍膝一下，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 30
+  },
+  {
+    "id": "BD-64",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿三步手腳操",
+    "emoji": "🤸",
+    "prompt": "坐穩，先拍膝兩下、再伸直右腿收回、最後雙掌朝上，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-65",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "左右交叉點膝",
+    "emoji": "🤸",
+    "prompt": "坐穩，右手碰左膝、左手碰右膝，再雙臂展開，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-66",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "腳跟腳尖加手勢",
+    "emoji": "🤸",
+    "prompt": "扶穩椅背，先抬腳跟放下，再抬腳尖放下，最後空出的手比讚，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-67",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "兩步一停比圈",
+    "emoji": "🤸",
+    "prompt": "在空曠處走兩小步，停住比圓圈，再走兩小步停住比讚。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-68",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿四拍節奏",
+    "emoji": "🤸",
+    "prompt": "坐穩，拍右膝、拍左膝、雙手合掌、雙臂展開，依序做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-69",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "左右手不同形狀",
+    "emoji": "🤸",
+    "prompt": "左手比圓圈、右手比讚，再交換，最後雙手張開，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-70",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "手腳交替前伸",
+    "emoji": "🤸",
+    "prompt": "坐穩，右手前伸配左腳前點，收回後換邊，最後雙掌合十，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-71",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "慢動作小機器人",
+    "emoji": "🤸",
+    "prompt": "雙肘彎曲、右腳前點、左腳前點、雙臂前伸，全部慢慢做，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-72",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "左右側點三手勢",
+    "emoji": "🤸",
+    "prompt": "扶椅背，右腳側點收回、左腳側點收回，再用空出的手比 1、2、3。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-73",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿抬膝畫圈",
+    "emoji": "🤸",
+    "prompt": "坐穩，右膝抬起放下，再左膝抬起放下，最後雙手各畫小圈，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-74",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "雙臂三方向",
+    "emoji": "🤸",
+    "prompt": "雙臂先向前、再向兩側、再向上，最後放下，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-75",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "肩膀手腕手指操",
+    "emoji": "🤸",
+    "prompt": "先提肩放鬆，再手腕畫圈，最後五指依序張開，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-76",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "前後小步配拍肩",
+    "emoji": "🤸",
+    "prompt": "向前小步一步碰雙肩，退回原位碰腰，再向兩側展臂，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-77",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿點腳數三拍",
+    "emoji": "🤸",
+    "prompt": "坐穩，右腳點地、左腳點地、雙腳腳跟抬起放下，默數三拍，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-78",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "握拳張掌輪流做",
+    "emoji": "🤸",
+    "prompt": "左手握拳右手張掌，再交換，接著雙掌合十，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-79",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "展臂轉掌碰肩",
+    "emoji": "🤸",
+    "prompt": "雙臂側展，掌心向上再向下，接著碰自己的雙肩，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-80",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿腳尖腳跟交換",
+    "emoji": "🤸",
+    "prompt": "坐穩，右腳尖點地、左腳跟點地，再交換，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-81",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "手指數字倒序",
+    "emoji": "🤸",
+    "prompt": "左右手輪流比 5、4、3、2、1，再雙手握拳張開。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-82",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "小樹長大再開花",
+    "emoji": "🤸",
+    "prompt": "雙腳站穩，雙手從腰慢慢升到胸前再上舉，最後張開五指，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-83",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿抬腿換掌心",
+    "emoji": "🤸",
+    "prompt": "坐穩，右腿伸直時掌心向上，收回時掌心向下，換左腿，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-84",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "側點腳碰對側肩",
+    "emoji": "🤸",
+    "prompt": "右腳側點時左手碰右肩，收回；換邊後雙臂展開，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-85",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "拍膝展掌摸頭",
+    "emoji": "🤸",
+    "prompt": "坐穩，拍膝一次、雙手張開、輕碰頭頂，再收回，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-86",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "前推側展配握拳",
+    "emoji": "🤸",
+    "prompt": "雙掌前推、雙臂側展、雙手握拳收回，做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-87",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿抬膝手比數字",
+    "emoji": "🤸",
+    "prompt": "坐穩，右膝抬起放下比 1，左膝抬起放下比 2，雙手展開比 3，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-88",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "左右點步手腕轉",
+    "emoji": "🤸",
+    "prompt": "向右小步點地收回，向左小步點地收回，雙手手腕各轉兩圈，做 3 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-89",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "肩腰膝三站",
+    "emoji": "🤸",
+    "prompt": "站穩，雙手碰肩、碰腰，再坐到穩固椅子上碰膝，最後慢慢站起，做 2 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "BD-90",
+    "game": "body",
+    "difficulty": "困難",
+    "title": "坐姿手腳四連動",
+    "emoji": "🤸",
+    "prompt": "坐穩，雙掌前推、雙腳前點、雙掌收回、雙腳收回，依序做 4 組。請慢慢做，先清出空間；椅子要穩固，不舒服就停下，家人陪同。",
+    "timerSec": 40
+  },
+  {
+    "id": "LS-10",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "摸摸左耳",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：輕碰左耳一下。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-11",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "摸摸右耳",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：輕碰右耳一下。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-12",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "指向天花板",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用手指向天花板。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-13",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "指向地板",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用手指向地板。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-14",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "雙手放腰",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：把雙手放在腰上。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-15",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "雙手放膝蓋",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：坐穩後把雙手放到膝蓋上。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-16",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "揮右手",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用右手揮兩下。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-17",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "揮左手",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用左手揮兩下。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-18",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "比一個讚",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用一隻手比出讚。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-19",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "比數字二",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用手指比出數字 2。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-20",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "比數字三",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用手指比出數字 3。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-21",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "雙掌合起來",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：把兩個手掌輕輕合起來。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-22",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "張開五根手指",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：張開一隻手的五根手指。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-23",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "輕碰下巴",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：用一隻手輕碰自己的下巴。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-24",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "指指自己的鞋",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：指向自己腳上的鞋；沒穿鞋就指向腳。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-25",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說出自己的名字",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：清楚說出自己的名字。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-26",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說出一種水果",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：說出一種水果的名字。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-27",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說出一種蔬菜",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：說出一種蔬菜的名字。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-28",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說出一種交通工具",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：說出一種交通工具的名字。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-29",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說出一種藍色物品",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：說出一樣藍色的物品。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-30",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說出一種綠色物品",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：說出一樣綠色的物品。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-31",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "學小貓叫",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：說一次「喵」。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-32",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "學小牛叫",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：說一次「哞」。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-33",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "說一句謝謝",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：清楚說一次「謝謝」。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-34",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "露出笑容",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：對家人露出笑容。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-35",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "握拳一次",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：把雙手握拳再放鬆。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-36",
+    "game": "listen",
+    "difficulty": "簡單",
+    "title": "轉動手腕",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：雙手手腕各慢慢轉一小圈。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 20
+  },
+  {
+    "id": "LS-37",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "摸頭再揮手",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先輕碰頭頂，再揮右手兩下。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-38",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "摸肩再比讚",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先輕碰左肩，再用右手比讚。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-39",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "指地板再指上方",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先指地板，再指天花板。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-40",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "握拳再摸耳",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先雙手握拳放鬆，再摸右耳。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-41",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "拍膝再合掌",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：坐穩，先拍膝兩下，再雙掌合起。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-42",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "比二再比四",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先比數字 2，再比數字 4。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-43",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "說名字再說水果",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先說自己的名字，再說一種水果。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-44",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "說動物再學叫聲",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先說「貓」，再學一次貓叫。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-45",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "摸腰再展開手",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先雙手放腰，再向兩側展開手臂。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-46",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "揮左手再揮右手",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先揮左手一次，再揮右手兩次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-47",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "指鞋再說顏色",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先指自己的鞋，再說鞋的顏色；沒穿鞋就指衣服說顏色。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-48",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "說早安再微笑",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先說「早安」，再露出笑容。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-49",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "摸下巴再比圈",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先摸下巴，再用拇指食指比圓圈。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-50",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "掌心上翻再握拳",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先把雙掌翻向上，再握拳一次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-51",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "摸右肩再左肩",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先左手摸右肩，再右手摸左肩。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-52",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "說數字再比手勢",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先說「五」，再用手比數字 5。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-53",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "耳朵與鼻子反應",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人輪流說「耳朵」或「鼻子」，你就摸對應部位，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-54",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "紅綠燈手勢",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「紅燈」就雙手放腰，說「綠燈」就揮手，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-55",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "水果與動物反應",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「蘋果」就比讚，說「小狗」就握拳，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-56",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "大小手掌",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「大」就張開手掌，說「小」就握拳，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-57",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "左右耳朵反著摸",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「左」就摸右耳，說「右」就摸左耳，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-58",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "晴雨兩種動作",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「晴天」就展開雙臂，說「下雨」就雙手放頭頂，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-59",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "一二手勢交換",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「一」就比 2，說「二」就比 1，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-60",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "開始才拍膝",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人先說「準備」，你保持不動；聽到「開始」才拍膝兩下。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-61",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "停止就收手",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「揮手」就揮手，說「停止」就把手放腰，輪流說三組。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-62",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "問候詞配動作",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「你好」就揮手，說「謝謝」就雙掌合十，共做四次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-63",
+    "game": "listen",
+    "difficulty": "普通",
+    "title": "動物口令分類",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「貓」或「狗」就摸肩，說「車」就雙手放腰，共說六次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 25
+  },
+  {
+    "id": "LS-64",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "耳肩手掌三步",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序摸左耳、摸右肩、雙掌合十。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-65",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "數字水果手勢",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序說數字 6、說一種黃色水果、比出讚。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-66",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "左右上下連鎖",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序左手指上、右手指下、雙手放腰。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-67",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "握拳拍膝展臂",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序握拳一次、坐穩拍膝兩下、展開雙臂。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-68",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "動物顏色名字",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序說一種動物、一種顏色、自己的名字。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-69",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "摸頭指腳揮手",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序摸頭、指腳、揮左手兩下。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-70",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "三段數字手勢",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序比 3、比 1、比 4，再按相同順序說出數字。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-71",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "右左合掌順序",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序右手比讚、左手握拳、雙掌合十。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-72",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "謝謝早安再微笑",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序說「謝謝」、說「早安」、露出笑容。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-73",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "指前指側摸腰",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：依序右手指前方、左手指左側、雙手放腰。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-74",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "三色指令",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「紅」就摸頭、「黃」就握拳、「綠」就比讚，任意說六次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-75",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "三種天氣",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「晴」就展臂、「雨」就摸頭、「風」就揮手，任意說六次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-76",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "動物交通水果",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「貓、車、蘋果、狗、香蕉、公車」；動物摸肩、交通工具握拳、水果比讚。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-77",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "奇偶口令",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念 1 到 6 的任意六個數字；奇數比讚、偶數雙掌合十。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-78",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "數字門檻",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「2、8、5、7、3、6」；大於 5 就揮手，其餘雙手放腰。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-79",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "雙詞秘密指令",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「紅蘋果、青蘋果、紅蘋果、黃香蕉」；只有「紅蘋果」才摸頭。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-80",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "先名字才動作",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人先叫你的名字，接著說「比讚」才比讚；沒有先叫名字的「比讚」不要動，共試四組。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-81",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "兩次鈴聲才合掌",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「叮、咚、叮叮、咚咚、叮叮」；只有「叮叮」才雙掌合十。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-82",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "動詞反向三選",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「張手」你握拳、「握拳」你張手、「放腰」你放腰，任意說六次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-83",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "記住最後口令",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「摸頭、比讚、揮手」，全部聽完後只做最後一個動作。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-84",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "只做第二步",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「握拳、摸肩、合掌」，全部聽完後只做第二個動作。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-85",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "倒序三動作",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「摸頭、揮手、比讚」，全部聽完後從最後一個動作倒著做。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-86",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "有請才回應",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「請摸頭、摸肩、請比讚、揮手、請合掌」；只有開頭有「請」才做。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-87",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "換規則後再回應",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：先「紅」摸頭、「藍」比讚，各試一次；家人說「交換」後改成「紅」比讚、「藍」摸頭，各試兩次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-88",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "連續相同才握拳",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人念「貓、狗、狗、貓、貓、鳥」；聽到與上一個相同的動物才握拳一次。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-89",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "數字與方向",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「1 左、2 右、3 左、2 左」；只在數字是 2 時揮指定那側的手。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "LS-90",
+    "game": "listen",
+    "difficulty": "困難",
+    "title": "否定口令",
+    "emoji": "👂",
+    "prompt": "先聽完指令再做：家人說「不要摸頭，請摸肩；不要握拳，請合掌」；只做被要求的摸肩與合掌，依序完成。可以請家人唸給你聽，安全站穩或坐穩。",
+    "timerSec": 35
+  },
+  {
+    "id": "MM-10",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🍐 梨子 → 🍊 橘子",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🍐 梨子",
+      "🍊 橘子"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-11",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🐶 小狗 → 🐰 兔子",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🐶 小狗",
+      "🐰 兔子"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-12",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🚗 汽車 → 🚲 腳踏車",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🚗 汽車",
+      "🚲 腳踏車"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-13",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "☀️ 太陽 → 🌙 月亮",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "☀️ 太陽",
+      "🌙 月亮"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-14",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🌳 大樹 → 🌸 花朵",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🌳 大樹",
+      "🌸 花朵"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-15",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🧦 襪子 → 🧢 帽子",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🧦 襪子",
+      "🧢 帽子"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-16",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🥄 湯匙 → 🍴 叉子",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🥄 湯匙",
+      "🍴 叉子"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-17",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🎈 氣球 → 🎁 禮物",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🎈 氣球",
+      "🎁 禮物"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-18",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🐟 小魚 → 🦀 螃蟹",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🐟 小魚",
+      "🦀 螃蟹"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-19",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🍞 麵包 → 🥚 雞蛋",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🍞 麵包",
+      "🥚 雞蛋"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-20",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🪑 椅子 → 🛏️ 床",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🪑 椅子",
+      "🛏️ 床"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-21",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🖍️ 蠟筆 → ✏️ 鉛筆",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🖍️ 蠟筆",
+      "✏️ 鉛筆"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-22",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🍇 葡萄 → 🍉 西瓜",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🍇 葡萄",
+      "🍉 西瓜"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-23",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🐻 小熊 → 🦊 狐狸",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🐻 小熊",
+      "🦊 狐狸"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-24",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "⛵ 帆船 → ✈️ 飛機",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "⛵ 帆船",
+      "✈️ 飛機"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-25",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "💛 黃色 → 💙 藍色",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "💛 黃色",
+      "💙 藍色"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-26",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "🔺 三角形 → ⭕ 圓形",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "🔺 三角形",
+      "⭕ 圓形"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-27",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "👋 揮手 → 👍 比讚",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "👋 揮手",
+      "👍 比讚"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-28",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "👐 張手 → ✊ 握拳",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "👐 張手",
+      "✊ 握拳"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-29",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "👃 摸鼻 → 🫶 比愛心",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "👃 摸鼻",
+      "🫶 比愛心"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-30",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字順序：1－5",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "1",
+      "5"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-31",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字順序：3－9",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "3",
+      "9"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-32",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字順序：6－2",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "6",
+      "2"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-33",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字順序：8－4",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "8",
+      "4"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-34",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字順序：7－1",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "7",
+      "1"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-35",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字順序：9－6",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "9",
+      "6"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-36",
+    "game": "memory",
+    "difficulty": "簡單",
+    "title": "數字順序：4－3",
+    "emoji": "🧠",
+    "prompt": "先看 5 秒，再按「蓋起來」，不看提示依原順序說出這兩項。",
+    "items": [
+      "4",
+      "3"
+    ],
+    "timerSec": 10
+  },
+  {
+    "id": "MM-37",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🍎 蘋果 → 🍐 梨子 → 🍇 葡萄",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🍎 蘋果",
+      "🍐 梨子",
+      "🍇 葡萄"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-38",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🐶 小狗 → 🐟 小魚 → 🦊 狐狸",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🐶 小狗",
+      "🐟 小魚",
+      "🦊 狐狸"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-39",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🚗 汽車 → ⛵ 帆船 → 🚲 腳踏車",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🚗 汽車",
+      "⛵ 帆船",
+      "🚲 腳踏車"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-40",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🌙 月亮 → ⭐ 星星 → ☀️ 太陽",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🌙 月亮",
+      "⭐ 星星",
+      "☀️ 太陽"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-41",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🎈 氣球 → 🎁 禮物 → 🎀 緞帶",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🎈 氣球",
+      "🎁 禮物",
+      "🎀 緞帶"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-42",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🥄 湯匙 → 🥣 碗 → 🍴 叉子",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🥄 湯匙",
+      "🥣 碗",
+      "🍴 叉子"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-43",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🧦 襪子 → 🧢 帽子 → 👕 上衣",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🧦 襪子",
+      "🧢 帽子",
+      "👕 上衣"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-44",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🌳 大樹 → 🌸 花朵 → 🍀 葉子",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🌳 大樹",
+      "🌸 花朵",
+      "🍀 葉子"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-45",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🖍️ 蠟筆 → ✏️ 鉛筆 → 📏 尺",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🖍️ 蠟筆",
+      "✏️ 鉛筆",
+      "📏 尺"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-46",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🐰 兔子 → 🐻 小熊 → 🐱 小貓",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🐰 兔子",
+      "🐻 小熊",
+      "🐱 小貓"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-47",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🍞 麵包 → 🥚 雞蛋 → 🥛 牛奶",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🍞 麵包",
+      "🥚 雞蛋",
+      "🥛 牛奶"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-48",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "⚽ 足球 → 🏀 籃球 → 🎾 網球",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "⚽ 足球",
+      "🏀 籃球",
+      "🎾 網球"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-49",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🔺 三角形 → 🟦 正方形 → ⭕ 圓形",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🔺 三角形",
+      "🟦 正方形",
+      "⭕ 圓形"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-50",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "💚 綠色 → 💛 黃色 → ❤️ 紅色",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "💚 綠色",
+      "💛 黃色",
+      "❤️ 紅色"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-51",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🪑 椅子 → 🛏️ 床 → 🚪 門",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "🪑 椅子",
+      "🛏️ 床",
+      "🚪 門"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-52",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "👋 揮手 → 👍 比讚 → ✊ 握拳",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序做出這些動作。",
+    "items": [
+      "👋 揮手",
+      "👍 比讚",
+      "✊ 握拳"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-53",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "👃 摸鼻 → 🙆 舉手 → 👐 張手",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序做出這些動作。",
+    "items": [
+      "👃 摸鼻",
+      "🙆 舉手",
+      "👐 張手"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-54",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "🫡 敬禮 → 👏 拍手 → 👂 摸耳",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序做出這些動作。",
+    "items": [
+      "🫡 敬禮",
+      "👏 拍手",
+      "👂 摸耳"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-55",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：1－4－7－2",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "1",
+      "4",
+      "7",
+      "2"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-56",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：9－3－5－8",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "9",
+      "3",
+      "5",
+      "8"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-57",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：2－6－1－9",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "2",
+      "6",
+      "1",
+      "9"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-58",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：7－5－3－4",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "7",
+      "5",
+      "3",
+      "4"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-59",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：8－2－4－6",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-60",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：5－1－8－3",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "5",
+      "1",
+      "8",
+      "3"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-61",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：4－7－9－1",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "4",
+      "7",
+      "9",
+      "1"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-62",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：6－8－2－5",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "6",
+      "8",
+      "2",
+      "5"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-63",
+    "game": "memory",
+    "difficulty": "普通",
+    "title": "數字順序：3－9－6－7",
+    "emoji": "🧠",
+    "prompt": "先看 7 秒，再按「蓋起來」，不看提示依原順序說出全部項目。",
+    "items": [
+      "3",
+      "9",
+      "6",
+      "7"
+    ],
+    "timerSec": 15
+  },
+  {
+    "id": "MM-64",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🍊 橘子 → 🐟 小魚 → 🚲 腳踏車 → 🌸 花朵 → 🧢 帽子",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🍊 橘子",
+      "🐟 小魚",
+      "🚲 腳踏車",
+      "🌸 花朵",
+      "🧢 帽子"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-65",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🐻 小熊 → 🥣 碗 → 🎁 禮物 → ☀️ 太陽 → ✏️ 鉛筆",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🐻 小熊",
+      "🥣 碗",
+      "🎁 禮物",
+      "☀️ 太陽",
+      "✏️ 鉛筆"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-66",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "⛵ 帆船 → 🍞 麵包 → 🦊 狐狸 → 🪑 椅子 → 🍀 葉子",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "⛵ 帆船",
+      "🍞 麵包",
+      "🦊 狐狸",
+      "🪑 椅子",
+      "🍀 葉子"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-67",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🥚 雞蛋 → 🎀 緞帶 → 🐰 兔子 → 📏 尺 → 🛏️ 床",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🥚 雞蛋",
+      "🎀 緞帶",
+      "🐰 兔子",
+      "📏 尺",
+      "🛏️ 床"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-68",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🍐 梨子 → ⚽ 足球 → 🚪 門 → 🐶 小狗 → 💛 黃色",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🍐 梨子",
+      "⚽ 足球",
+      "🚪 門",
+      "🐶 小狗",
+      "💛 黃色"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-69",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🧦 襪子 → 🌳 大樹 → 🎾 網球 → 🍇 葡萄 → 🖍️ 蠟筆",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🧦 襪子",
+      "🌳 大樹",
+      "🎾 網球",
+      "🍇 葡萄",
+      "🖍️ 蠟筆"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-70",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🌙 月亮 → 🍴 叉子 → 👕 上衣 → 🐱 小貓 → 🚗 汽車",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🌙 月亮",
+      "🍴 叉子",
+      "👕 上衣",
+      "🐱 小貓",
+      "🚗 汽車"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-71",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🌸 花朵 → 🏀 籃球 → 🍉 西瓜 → 🥄 湯匙 → ⭐ 星星",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🌸 花朵",
+      "🏀 籃球",
+      "🍉 西瓜",
+      "🥄 湯匙",
+      "⭐ 星星"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-72",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🧢 帽子 → 🥛 牛奶 → 🐟 小魚 → 🎈 氣球 → 🌳 大樹",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🧢 帽子",
+      "🥛 牛奶",
+      "🐟 小魚",
+      "🎈 氣球",
+      "🌳 大樹"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-73",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "✏️ 鉛筆 → 🍞 麵包 → 🪑 椅子 → ⛵ 帆船 → 💚 綠色",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "✏️ 鉛筆",
+      "🍞 麵包",
+      "🪑 椅子",
+      "⛵ 帆船",
+      "💚 綠色"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-74",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🚲 腳踏車 → 🦀 螃蟹 → 🎁 禮物 → 🥣 碗 → ☀️ 太陽",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🚲 腳踏車",
+      "🦀 螃蟹",
+      "🎁 禮物",
+      "🥣 碗",
+      "☀️ 太陽"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-75",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🟦 正方形 → 🍊 橘子 → 🐻 小熊 → 📏 尺 → 🎀 緞帶",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🟦 正方形",
+      "🍊 橘子",
+      "🐻 小熊",
+      "📏 尺",
+      "🎀 緞帶"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-76",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🔺 三角形 → ⭕ 圓形 → 💛 黃色 → 💙 藍色 → ❤️ 紅色",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序說出五個項目。",
+    "items": [
+      "🔺 三角形",
+      "⭕ 圓形",
+      "💛 黃色",
+      "💙 藍色",
+      "❤️ 紅色"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-77",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "👋 揮手 → 👍 比讚 → ✊ 握拳 → 👐 張手",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序做出四個動作。",
+    "items": [
+      "👋 揮手",
+      "👍 比讚",
+      "✊ 握拳",
+      "👐 張手"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-78",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "👂 摸耳 → 🙆 舉手 → 🫡 敬禮 → 👏 拍手",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序做出四個動作。",
+    "items": [
+      "👂 摸耳",
+      "🙆 舉手",
+      "🫡 敬禮",
+      "👏 拍手"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-79",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "👃 摸鼻 → 👐 張手 → 👋 揮手 → 👍 比讚",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序做出四個動作。",
+    "items": [
+      "👃 摸鼻",
+      "👐 張手",
+      "👋 揮手",
+      "👍 比讚"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-80",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "👏 拍手 → ✊ 握拳 → 👂 摸耳 → 🙆 舉手",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序做出四個動作。",
+    "items": [
+      "👏 拍手",
+      "✊ 握拳",
+      "👂 摸耳",
+      "🙆 舉手"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-81",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "🫡 敬禮 → 👋 揮手 → 👃 摸鼻 → 🫶 比愛心",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示依原順序做出四個動作。",
+    "items": [
+      "🫡 敬禮",
+      "👋 揮手",
+      "👃 摸鼻",
+      "🫶 比愛心"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-82",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：2－8－4－1－7",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "2",
+      "8",
+      "4",
+      "1",
+      "7"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-83",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：6－3－9－2－5",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "6",
+      "3",
+      "9",
+      "2",
+      "5"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-84",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：1－7－5－8－4",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "1",
+      "7",
+      "5",
+      "8",
+      "4"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-85",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：9－4－2－6－3",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "9",
+      "4",
+      "2",
+      "6",
+      "3"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-86",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：3－6－8－5－1",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "3",
+      "6",
+      "8",
+      "5",
+      "1"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-87",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：8－1－6－3－9",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "8",
+      "1",
+      "6",
+      "3",
+      "9"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-88",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：5－9－7－4－2",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "5",
+      "9",
+      "7",
+      "4",
+      "2"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-89",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：4－2－1－9－6",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "4",
+      "2",
+      "1",
+      "9",
+      "6"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "MM-90",
+    "game": "memory",
+    "difficulty": "困難",
+    "title": "數字順序：7－5－3－1－8",
+    "emoji": "🧠",
+    "prompt": "先看 8 秒，再按「蓋起來」，不看提示從最後一項倒著說回第一項。",
+    "items": [
+      "7",
+      "5",
+      "3",
+      "1",
+      "8"
+    ],
+    "timerSec": 20
+  },
+  {
+    "id": "FN-10",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找紅色物品",
+    "emoji": "🔍",
+    "prompt": "找一件紅色的物品。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-11",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找藍色物品",
+    "emoji": "🔍",
+    "prompt": "找一件藍色的物品。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-12",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找綠色物品",
+    "emoji": "🔍",
+    "prompt": "找一件綠色的物品。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-13",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找白色物品",
+    "emoji": "🔍",
+    "prompt": "找一件白色的物品。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-14",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找黑色物品",
+    "emoji": "🔍",
+    "prompt": "找一件黑色的物品。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-15",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一條毛巾",
+    "emoji": "🔍",
+    "prompt": "找一條乾淨的毛巾。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-16",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個抱枕",
+    "emoji": "🔍",
+    "prompt": "找一個抱枕。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-17",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一頂帽子",
+    "emoji": "🔍",
+    "prompt": "找一頂帽子。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-18",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一件上衣",
+    "emoji": "🔍",
+    "prompt": "找一件上衣。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-19",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個袋子",
+    "emoji": "🔍",
+    "prompt": "找一個可重複使用的袋子。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-20",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一張紙",
+    "emoji": "🔍",
+    "prompt": "找一張沒有尖銳邊緣的紙。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-21",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一支蠟筆",
+    "emoji": "🔍",
+    "prompt": "找一支蠟筆。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-22",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個積木",
+    "emoji": "🔍",
+    "prompt": "找一個適合你年齡的大積木。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-23",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個玩偶",
+    "emoji": "🔍",
+    "prompt": "找一個玩偶。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-24",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個玩具車",
+    "emoji": "🔍",
+    "prompt": "找一輛玩具車。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-25",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一把湯匙",
+    "emoji": "🔍",
+    "prompt": "找一把不尖銳的湯匙。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-26",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個塑膠杯",
+    "emoji": "🔍",
+    "prompt": "找一個空的塑膠杯。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-27",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個空紙盒",
+    "emoji": "🔍",
+    "prompt": "找一個空紙盒。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-28",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一張衛生紙",
+    "emoji": "🔍",
+    "prompt": "找一張乾淨的衛生紙。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-29",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個球",
+    "emoji": "🔍",
+    "prompt": "找一個玩具球。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-30",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一雙拖鞋",
+    "emoji": "🔍",
+    "prompt": "找一雙拖鞋。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-31",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個衣架",
+    "emoji": "🔍",
+    "prompt": "找一個塑膠衣架。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-32",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個坐墊",
+    "emoji": "🔍",
+    "prompt": "找一個坐墊。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-33",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一塊橡皮擦",
+    "emoji": "🔍",
+    "prompt": "找一塊橡皮擦。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-34",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一張貼紙",
+    "emoji": "🔍",
+    "prompt": "找一張貼紙或貼有貼紙的物品。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-35",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一個髮圈",
+    "emoji": "🔍",
+    "prompt": "找一個髮圈。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-36",
+    "game": "find",
+    "difficulty": "簡單",
+    "title": "找一件條紋物品",
+    "emoji": "🔍",
+    "prompt": "找一件有條紋的物品。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 30
+  },
+  {
+    "id": "FN-37",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找長方形物品",
+    "emoji": "🔍",
+    "prompt": "找一件長方形的物品，說出它的用途。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-38",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找正方形物品",
+    "emoji": "🔍",
+    "prompt": "找一件正方形的物品，指出四條邊。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-39",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找三角形圖案",
+    "emoji": "🔍",
+    "prompt": "找一件有三角形圖案的物品，指出圖案。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-40",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找可折疊物品",
+    "emoji": "🔍",
+    "prompt": "找一件可折疊的安全物品，示範輕輕折起。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-41",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有拉鍊物品",
+    "emoji": "🔍",
+    "prompt": "找一件有拉鍊的物品，指出拉鍊。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-42",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有鈕扣物品",
+    "emoji": "🔍",
+    "prompt": "找一件有鈕扣的物品，指出鈕扣。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-43",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有口袋物品",
+    "emoji": "🔍",
+    "prompt": "找一件有口袋的物品，指出口袋。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-44",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有提把物品",
+    "emoji": "🔍",
+    "prompt": "找一件有提把的物品，說出如何拿。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-45",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有輪子物品",
+    "emoji": "🔍",
+    "prompt": "找一件小型玩具上有輪子的物品，數一數輪子。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-46",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找會滾的玩具",
+    "emoji": "🔍",
+    "prompt": "找一件會滾的玩具，在地上輕輕示範。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-47",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找可以擦乾的物品",
+    "emoji": "🔍",
+    "prompt": "找一件可用來擦乾手的物品，說出名字。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-48",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找可以畫畫的物品",
+    "emoji": "🔍",
+    "prompt": "找一件可用來畫畫的安全物品，說出名字。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-49",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找可以保暖的物品",
+    "emoji": "🔍",
+    "prompt": "找一件能保暖的物品，說出使用時機。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-50",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找可以遮陽的物品",
+    "emoji": "🔍",
+    "prompt": "找一件能遮陽的物品，說出使用方法。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-51",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找可以裝文具的物品",
+    "emoji": "🔍",
+    "prompt": "找一件能裝文具的物品，說出可裝哪些文具。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-52",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找布做的物品",
+    "emoji": "🔍",
+    "prompt": "找一件布製物品，說說摸起來的感覺。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-53",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找紙做的物品",
+    "emoji": "🔍",
+    "prompt": "找一件紙製物品，說出用途。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-54",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找塑膠做的物品",
+    "emoji": "🔍",
+    "prompt": "找一件安全的塑膠製物品，說出用途。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-55",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找表面光滑的物品",
+    "emoji": "🔍",
+    "prompt": "找一件表面光滑的物品，輕摸並描述。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-56",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找表面有紋路的物品",
+    "emoji": "🔍",
+    "prompt": "找一件表面有紋路的物品，指出紋路。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-57",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有動物圖案的物品",
+    "emoji": "🔍",
+    "prompt": "找一件有動物圖案的物品，說出動物名字。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-58",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有花朵圖案的物品",
+    "emoji": "🔍",
+    "prompt": "找一件有花朵圖案的物品，指出花朵。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-59",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有兩種顏色的物品",
+    "emoji": "🔍",
+    "prompt": "找一件有兩種顏色的物品，說出兩種顏色。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-60",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有圓點圖案的物品",
+    "emoji": "🔍",
+    "prompt": "找一件有圓點圖案的物品，指出圓點。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-61",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找有蓋子的空容器",
+    "emoji": "🔍",
+    "prompt": "找一個安全、有蓋子的空容器，示範蓋好。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-62",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找可以捲起的物品",
+    "emoji": "🔍",
+    "prompt": "找一件可以捲起的物品，輕輕示範。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-63",
+    "game": "find",
+    "difficulty": "普通",
+    "title": "找成對使用的物品",
+    "emoji": "🔍",
+    "prompt": "找一組通常成對使用的物品，說明原因。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 40
+  },
+  {
+    "id": "FN-64",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找紅色又柔軟",
+    "emoji": "🔍",
+    "prompt": "找一件紅色且柔軟的物品，說明兩個條件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-65",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找黃色又能穿戴",
+    "emoji": "🔍",
+    "prompt": "找一件黃色且能穿戴的物品，說明兩個條件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-66",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找綠色又有圖案",
+    "emoji": "🔍",
+    "prompt": "找一件綠色且有圖案的物品，指出符合之處。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-67",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找白色又是布製",
+    "emoji": "🔍",
+    "prompt": "找一件白色且布製的物品，說明兩個條件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-68",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找黑色又有拉鍊",
+    "emoji": "🔍",
+    "prompt": "找一件黑色且有拉鍊的物品，指出符合之處。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-69",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找長方形又能裝東西",
+    "emoji": "🔍",
+    "prompt": "找一件長方形且可裝東西的物品，說明用途。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-70",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找圓形又是塑膠製",
+    "emoji": "🔍",
+    "prompt": "找一件圓形且塑膠製的物品，說明兩個條件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-71",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找柔軟又有動物圖案",
+    "emoji": "🔍",
+    "prompt": "找一件柔軟且有動物圖案的物品，說出動物。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-72",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找可折疊又有條紋",
+    "emoji": "🔍",
+    "prompt": "找一件可折疊且有條紋的物品，指出條紋。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-73",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找有提把又是布製",
+    "emoji": "🔍",
+    "prompt": "找一件有提把且布製的物品，說明兩個條件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-74",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找同色不同用途",
+    "emoji": "🔍",
+    "prompt": "找兩件同色但用途不同的物品，說明用途。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-75",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找同用途不同顏色",
+    "emoji": "🔍",
+    "prompt": "找兩件用途相同但顏色不同的物品，說出顏色。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-76",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找同形狀不同大小",
+    "emoji": "🔍",
+    "prompt": "找兩件形狀相同但大小不同的物品，排出大小。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-77",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找同材質不同形狀",
+    "emoji": "🔍",
+    "prompt": "找兩件材質相同但形狀不同的安全物品，說明材質與形狀。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-78",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找同圖案不同物品",
+    "emoji": "🔍",
+    "prompt": "找兩件都有動物圖案但種類不同的物品，說出物品名字。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-79",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找一硬一軟",
+    "emoji": "🔍",
+    "prompt": "找一件硬物和一件軟物，描述觸感差別。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-80",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找一長一短",
+    "emoji": "🔍",
+    "prompt": "找兩件可比較長度的安全物品，指出較長的一件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-81",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找一輕一重",
+    "emoji": "🔍",
+    "prompt": "找兩件能輕鬆拿起的安全物品，說說哪件較重。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-82",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找兩件互相搭配",
+    "emoji": "🔍",
+    "prompt": "找兩件會搭配使用的安全物品，說明如何搭配。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-83",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找三件同色物品",
+    "emoji": "🔍",
+    "prompt": "找三件相同顏色但不同種類的物品，說出名字。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-84",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找三件由小到大",
+    "emoji": "🔍",
+    "prompt": "找三件安全物品，依大小由小到大排好。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-85",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找兩件紙製用途不同",
+    "emoji": "🔍",
+    "prompt": "找兩件紙製而用途不同的物品，說明用途。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-86",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找兩件布製位置不同",
+    "emoji": "🔍",
+    "prompt": "在兩個不同房間各找一件布製物品，說出原本的位置。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-87",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找有蓋子又有圖案",
+    "emoji": "🔍",
+    "prompt": "找一件有蓋子且有圖案的安全空容器，說明兩個條件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-88",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找可捲起又能擦乾",
+    "emoji": "🔍",
+    "prompt": "找一件能捲起且能擦乾手的物品，說明兩個條件。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-89",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找紅色長方形紙製",
+    "emoji": "🔍",
+    "prompt": "找一件同時是紅色、長方形、紙製的物品，逐一說明。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
+  },
+  {
+    "id": "FN-90",
+    "game": "find",
+    "difficulty": "困難",
+    "title": "找柔軟有條紋能穿戴",
+    "emoji": "🔍",
+    "prompt": "找一件同時柔軟、有條紋、能穿戴的物品，逐一說明。只找伸手可及、乾淨安全的物品；不攀爬、不碰插座、玻璃、尖銳或熱物。找不到可指出例子或跳過，找到後放回原位。",
+    "timerSec": 60
   }
 ]
