@@ -3,13 +3,44 @@ import { DIFFICULTIES, GAMES, PLAYERS, QUESTIONS } from "@/lib/game-data";
 import { EMPTY_STATS, completeQuestion, drawQuestion, parseStats } from "@/lib/game-logic";
 
 describe("題庫", () => {
-  it("10 種遊戲、每種難度都有題目", () => {
-    expect(GAMES).toHaveLength(10);
+  it("13 種遊戲、每種難度都有題目", () => {
+    expect(GAMES).toHaveLength(13);
     for (const game of GAMES) {
       for (const difficulty of DIFFICULTIES) {
         const count = QUESTIONS.filter((q) => q.game === game.id && q.difficulty === difficulty).length;
         expect(count, `${game.name} ${difficulty}`).toBeGreaterThan(0);
       }
+    }
+  });
+
+  it("題號不重複，所有題目都對應已登錄遊戲與既有難度", () => {
+    expect(new Set(QUESTIONS.map((q) => q.id)).size).toBe(QUESTIONS.length);
+    for (const question of QUESTIONS) {
+      expect(GAMES.some((game) => game.id === question.game)).toBe(true);
+      expect(DIFFICULTIES).toContain(question.difficulty);
+    }
+  });
+
+  it.each(["opposites", "numbers", "sorting"])("新增 %s 各難度有三道完整題目且能不重複抽完", (game) => {
+    for (const difficulty of DIFFICULTIES) {
+      const pool = QUESTIONS.filter((q) => q.game === game && q.difficulty === difficulty);
+      expect(pool).toHaveLength(3);
+      let used: string[] = [];
+      const seen = new Set<string>();
+      for (const question of pool) {
+        expect(question.title.trim().length).toBeGreaterThan(0);
+        expect(question.prompt.trim().length).toBeGreaterThan(0);
+        expect(question.answer?.trim().length).toBeGreaterThan(0);
+        const result = drawQuestion(QUESTIONS, game, difficulty, used);
+        expect(result.question?.game).toBe(game);
+        expect(result.question?.difficulty).toBe(difficulty);
+        expect(seen.has(result.question?.id ?? "")).toBe(false);
+        seen.add(result.question?.id ?? "");
+        used = result.usedIds;
+      }
+      expect(seen.size).toBe(3);
+      const next = drawQuestion(QUESTIONS, game, difficulty, used);
+      expect(next.question?.id).not.toBe(used[used.length - 1]);
     }
   });
 });

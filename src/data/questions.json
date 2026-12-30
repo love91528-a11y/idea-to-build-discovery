@@ -855,5 +855,248 @@
     "emoji": "🔥",
     "prompt": "蹲下站起拍手算 1 下，完成 5 下。",
     "timerSec": 20
+  },
+  {
+    "id": "OP-01",
+    "game": "opposites",
+    "difficulty": "簡單",
+    "title": "大與小",
+    "emoji": "↔️",
+    "prompt": "請說出「大」的相反詞。",
+    "answer": "小"
+  },
+  {
+    "id": "OP-02",
+    "game": "opposites",
+    "difficulty": "簡單",
+    "title": "上與下",
+    "emoji": "↔️",
+    "prompt": "請說出「上」的相反詞。",
+    "answer": "下"
+  },
+  {
+    "id": "OP-03",
+    "game": "opposites",
+    "difficulty": "簡單",
+    "title": "長與短",
+    "emoji": "↔️",
+    "prompt": "請說出「長」的相反詞。",
+    "answer": "短"
+  },
+  {
+    "id": "OP-04",
+    "game": "opposites",
+    "difficulty": "普通",
+    "title": "快與慢",
+    "emoji": "↔️",
+    "prompt": "烏龜走得慢，請說出「慢」的相反詞，再用它說一句話。",
+    "answer": "快；例句：兔子跑得很快。"
+  },
+  {
+    "id": "OP-05",
+    "game": "opposites",
+    "difficulty": "普通",
+    "title": "冷與熱",
+    "emoji": "↔️",
+    "prompt": "冰水是冷的，請說出「冷」的相反詞，再用它說一句話。",
+    "answer": "熱；例句：剛煮好的湯很熱。"
+  },
+  {
+    "id": "OP-06",
+    "game": "opposites",
+    "difficulty": "普通",
+    "title": "輕與重",
+    "emoji": "↔️",
+    "prompt": "羽毛很輕，請說出「輕」的相反詞，再用它說一句話。",
+    "answer": "重；例句：裝滿書的書包很重。"
+  },
+  {
+    "id": "OP-07",
+    "game": "opposites",
+    "difficulty": "困難",
+    "title": "句子反過來",
+    "emoji": "↔️",
+    "prompt": "把「門是開的，燈是亮的」中的「開」和「亮」都換成相反詞，再說一次。",
+    "answer": "門是關的，燈是暗的。"
+  },
+  {
+    "id": "OP-08",
+    "game": "opposites",
+    "difficulty": "困難",
+    "title": "三組相反詞",
+    "emoji": "↔️",
+    "prompt": "依序說出「高、遠、乾淨」的相反詞。",
+    "answer": "低、近、骯髒。"
+  },
+  {
+    "id": "OP-09",
+    "game": "opposites",
+    "difficulty": "困難",
+    "title": "換個意思說",
+    "emoji": "↔️",
+    "prompt": "把「白天很熱，晚上很冷」中的「白天、熱、晚上、冷」都換成相反詞，再說一次。",
+    "answer": "晚上很冷，白天很熱。"
+  },
+  {
+    "id": "NU-01",
+    "game": "numbers",
+    "difficulty": "簡單",
+    "title": "蘋果有幾顆？",
+    "emoji": "🔢",
+    "prompt": "數一數：🍎 🍎 🍎，一共有幾顆蘋果？",
+    "answer": "3 顆。"
+  },
+  {
+    "id": "NU-02",
+    "game": "numbers",
+    "difficulty": "簡單",
+    "title": "接著數",
+    "emoji": "🔢",
+    "prompt": "說出 1、2、3 後面的下一個數字。",
+    "answer": "4。"
+  },
+  {
+    "id": "NU-03",
+    "game": "numbers",
+    "difficulty": "簡單",
+    "title": "哪邊比較多？",
+    "emoji": "🔢",
+    "prompt": "左邊有 2 顆球，右邊有 4 顆球，哪邊比較多？",
+    "answer": "右邊比較多。"
+  },
+  {
+    "id": "NU-04",
+    "game": "numbers",
+    "difficulty": "普通",
+    "title": "分享餅乾",
+    "emoji": "🔢",
+    "prompt": "原本有 7 塊餅乾，分給家人 2 塊，還剩幾塊？",
+    "answer": "5 塊。"
+  },
+  {
+    "id": "NU-05",
+    "game": "numbers",
+    "difficulty": "普通",
+    "title": "一起數積木",
+    "emoji": "🔢",
+    "prompt": "哥哥有 4 塊積木，央央有 3 塊，合起來有幾塊？",
+    "answer": "7 塊。"
+  },
+  {
+    "id": "NU-06",
+    "game": "numbers",
+    "difficulty": "普通",
+    "title": "數字排隊",
+    "emoji": "🔢",
+    "prompt": "把 8、3、6 從小到大排好，再說出來。",
+    "answer": "3、6、8。"
+  },
+  {
+    "id": "NU-07",
+    "game": "numbers",
+    "difficulty": "困難",
+    "title": "兩步算一算",
+    "emoji": "🔢",
+    "prompt": "原本有 10 顆珠子，拿走 3 顆，再放回 5 顆，現在有幾顆？",
+    "answer": "12 顆。"
+  },
+  {
+    "id": "NU-08",
+    "game": "numbers",
+    "difficulty": "困難",
+    "title": "平均分水果",
+    "emoji": "🔢",
+    "prompt": "12 顆草莓平均分給 3 個人，每人可以拿到幾顆？",
+    "answer": "4 顆。"
+  },
+  {
+    "id": "NU-09",
+    "game": "numbers",
+    "difficulty": "困難",
+    "title": "找數字規律",
+    "emoji": "🔢",
+    "prompt": "找出規律，說出 2、4、6、8 後面的兩個數字，並說明原因。",
+    "answer": "10、12；每次加 2。"
+  },
+  {
+    "id": "SO-01",
+    "game": "sorting",
+    "difficulty": "簡單",
+    "title": "找出水果",
+    "emoji": "🧺",
+    "prompt": "蘋果、鞋子、香蕉，哪些是水果？",
+    "answer": "蘋果、香蕉。"
+  },
+  {
+    "id": "SO-02",
+    "game": "sorting",
+    "difficulty": "簡單",
+    "title": "找出動物",
+    "emoji": "🧺",
+    "prompt": "貓、椅子、狗，哪些是動物？",
+    "answer": "貓、狗。"
+  },
+  {
+    "id": "SO-03",
+    "game": "sorting",
+    "difficulty": "簡單",
+    "title": "找出交通工具",
+    "emoji": "🧺",
+    "prompt": "公車、湯匙、火車，哪些是交通工具？",
+    "answer": "公車、火車。"
+  },
+  {
+    "id": "SO-04",
+    "game": "sorting",
+    "difficulty": "普通",
+    "title": "分成兩組",
+    "emoji": "🧺",
+    "prompt": "把蘋果、胡蘿蔔、香蕉、高麗菜分成水果和蔬菜兩組。",
+    "answer": "水果：蘋果、香蕉；蔬菜：胡蘿蔔、高麗菜。"
+  },
+  {
+    "id": "SO-05",
+    "game": "sorting",
+    "difficulty": "普通",
+    "title": "哪個不同類？",
+    "emoji": "🧺",
+    "prompt": "鉛筆、橡皮擦、尺、湯匙，哪個和其他三個不同類？說說原因。",
+    "answer": "湯匙；其他三個是文具，湯匙是餐具。"
+  },
+  {
+    "id": "SO-06",
+    "game": "sorting",
+    "difficulty": "普通",
+    "title": "水裡還是陸地？",
+    "emoji": "🧺",
+    "prompt": "把鯊魚、貓、章魚、狗，依主要生活在水裡或陸地分組。",
+    "answer": "水裡：鯊魚、章魚；陸地：貓、狗。"
+  },
+  {
+    "id": "SO-07",
+    "game": "sorting",
+    "difficulty": "困難",
+    "title": "兩個條件一起找",
+    "emoji": "🧺",
+    "prompt": "紅色圓球、藍色圓球、紅色方塊、黃色方塊，哪些是紅色？哪些是圓形？哪個同時符合兩個條件？",
+    "answer": "紅色：紅色圓球、紅色方塊；圓形：紅色圓球、藍色圓球；同時符合：紅色圓球。"
+  },
+  {
+    "id": "SO-08",
+    "game": "sorting",
+    "difficulty": "困難",
+    "title": "分成三個家",
+    "emoji": "🧺",
+    "prompt": "把貓、香蕉、公車、狗、蘋果、火車分成動物、水果、交通工具三組。",
+    "answer": "動物：貓、狗；水果：香蕉、蘋果；交通工具：公車、火車。"
+  },
+  {
+    "id": "SO-09",
+    "game": "sorting",
+    "difficulty": "困難",
+    "title": "換個方法分類",
+    "emoji": "🧺",
+    "prompt": "紅色圓球、藍色圓球、紅色方塊、藍色方塊，先按顏色分組，再按形狀分組。",
+    "answer": "按顏色：紅色圓球與紅色方塊一組，藍色圓球與藍色方塊一組；按形狀：兩個圓球一組，兩個方塊一組。"
   }
 ]

@@ -68,6 +68,9 @@ export const GAMES: Game[] = [
   { id: "riddle", name: "腦筋急轉彎", emoji: "💡", desc: "動動腦猜謎，再揭曉答案" },
   { id: "story", name: "故事接龍", emoji: "📖", desc: "抽故事開頭，輪流編下去" },
   { id: "speed", name: "速度挑戰", emoji: "⏱️", desc: "限時內完成指定小任務" },
+  { id: "opposites", name: "相反詞小高手", emoji: "↔️", desc: "說出相反詞，再揭曉答案" },
+  { id: "numbers", name: "數字小偵探", emoji: "🔢", desc: "數一數、算一算，找出數字答案" },
+  { id: "sorting", name: "分類小達人", emoji: "🧺", desc: "找出同一類，說說分類理由" },
 ];
 
 export const DIFFICULTIES: Difficulty[] = ["簡單", "普通", "困難"];
